@@ -12,8 +12,13 @@ block containers and boxes that establish a formatting context" />
   <link rel="author" title="Bert Bos" href="mailto:bert@w3.org" />
 
   <style type="text/css">
+  @font-face {
+    font-family: CSSTest;
+    src: url("/fonts/CSSTest/csstest-ascii.ttf");
+  }
+
   #container {width: 20em; background: red; text-align: center;
-    line-height: 1.2em}
+    line-height: 1.2em; font-family: CSSTest}
 
   /* The visible overflow of grandchild1 hides the red container background */
   #child1 {width: 10em; overflow: visible}
